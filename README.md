@@ -21,7 +21,7 @@ The tool contains a command line tool (CLI) to manage the backups. For more info
 
 ### AWS
 
-In order to make it work in AWS, we need a basic configuration values passed at installation time. It will be stored as User Configmap in the [Control Plane](https://docs.giantswarm.io/basics/app-platform/)
+In order to make it work in AWS, we need a basic configuration values passed at installation time. It will be stored as User Configmap in the [Control Plane](https://docs.giantswarm.io/overview/fleet-management/app-management/)
 
 ```yaml
 configuration:
